@@ -1,18 +1,21 @@
 # Nara Render
 
-[**▶ Buka notebook di Google Colab**](https://colab.research.google.com/github/25130704143-lang/nara-render/blob/main/Nara.ipynb)
+[**▶ Buka di Google Colab**](https://colab.research.google.com/github/25130704143-lang/nara-render/blob/main/Nara.ipynb)
 
-Uji gerak satu gambar menjadi video vertikal 5 detik dengan LTX-Video. Target keluaran MP4 tanpa suara, 288 × 512 piksel, 16 fps. Prompt awal mengatur gerakan kecil sambil bergandengan tangan di peron.
+Uji animasi dari satu gambar menggunakan LTX-Video. Video MP4 vertikal berdurasi 5 detik, 288 × 512 piksel, 16 fps, tanpa suara.
 
-## Mulai dari HP
+## Dari HP
 
-1. Buka tautan di atas dan masuk ke Google. Jika menu tersembunyi, aktifkan **Situs desktop** di Chrome.
-2. Pilih **Runtime → Change runtime type → T4 GPU** jika tersedia gratis. Jika kuota habis, coba lagi nanti.
-3. Tekan ▶ di bagian 1. Tunggu sampai muncul pesan siap.
-4. Jalankan bagian 2 dan pilih satu gambar JPG atau PNG vertikal 9:16 dari HP. Periksa pratinjau potongan gambar.
-5. Jalankan bagian 3. Kamu bisa mengganti prompt dan seed. Biarkan tab terbuka selama Colab mengunduh model dan merender video.
-6. Jalankan bagian 4 untuk menyimpan **Nara_01.mp4** sebelum sesi berakhir atau sebelum mengulang render.
+1. Buka tautan tadi di tab baru. Versi ini berjudul **Nara · Render dari HP** dan hanya punya satu bagian kode.
+2. Pilih GPU gratis di Runtime → Ubah jenis runtime jika tersedia. Jika kuota habis, coba lagi nanti.
+3. Tekan **Jalankan semua** sekali. Pilih satu gambar JPG, PNG atau WebP vertikal 9:16.
+4. Periksa pratinjau. Ketik **YA** lalu Enter untuk memulai. Enter kosong membatalkan. Model baru diunduh setelah konfirmasi.
+5. Tunggu sampai unduhan MP4 muncul. Jika diblokir, buka panel File di Colab dan simpan berkas Nara_….mp4 sebelum sesi berakhir.
 
-GitHub menyimpan kode. Render berjalan di sesi Colab dan tidak terhubung ke Muse. Gambar serta hasil render tidak dikirim ke repo ini. Hapus output jika membagikan salinan notebook.
+## Jika salah tekan
+
+Saat memilih gambar, tekan **Cancel upload**. Saat render, pilih **Runtime → Hentikan eksekusi**. Setelah menyimpan hasil, putuskan runtime agar tidak memakai GPU saat menganggur. Setiap percobaan menggunakan gambar yang baru dipilih dan nama keluaran yang berbeda.
+
+GitHub menyimpan kode. Render berjalan di Google Colab secara terpisah dari Muse. Gambar dan hasil tidak dipublikasikan ke repo. Hapus output pribadi sebelum berbagi salinan notebook.
 
 [Kuota Colab](https://research.google.com/colaboratory/faq.html) · [Model dan lisensi LTX-Video](https://huggingface.co/Lightricks/LTX-Video)
