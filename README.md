@@ -8,8 +8,8 @@ Uji animasi dari satu gambar menggunakan LTX-Video. Video MP4 vertikal berdurasi
 
 1. Buka tautan tadi di tab baru. Versi ini berjudul **Nara · Render dari HP** dan hanya punya satu bagian kode.
 2. Pilih GPU gratis di Runtime → Ubah jenis runtime jika tersedia. Jika kuota habis, coba lagi nanti.
-3. Tekan **Jalankan semua** sekali. Pilih satu gambar JPG, PNG atau WebP vertikal 9:16.
-4. Periksa pratinjau. Ketik **YA** lalu Enter untuk memulai. Enter kosong membatalkan. Model baru diunduh setelah konfirmasi.
+3. Centang **siap_render** dan tekan **Jalankan semua**. Jika belum dicentang, notebook hanya menampilkan petunjuk.
+4. Pilih satu gambar JPG, PNG atau WebP vertikal 9:16 untuk memulai. Model baru diunduh setelah gambar diterima.
 5. Tunggu sampai unduhan MP4 muncul. Jika diblokir, buka panel File di Colab dan simpan berkas Nara_….mp4 sebelum sesi berakhir.
 
 ## Jika salah tekan
